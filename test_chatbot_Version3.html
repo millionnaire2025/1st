@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test d'Intégration du Chatbot</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 40px;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .content {
+            line-height: 1.6;
+            color: #666;
+        }
+        
+        .highlight {
+            background-color: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #2196f3;
+        }
+        
+        .code-block {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Test d'Intégration du Chatbot</h1>
+        
+        <div class="content">
+            <p>Cette page sert à tester l'intégration du widget de chatbot. Le chatbot devrait apparaître en bas à droite de la page.</p>
+            
+            <div class="highlight">
+                <h3>Instructions d'intégration :</h3>
+                <p>Pour intégrer ce chatbot sur votre site web, ajoutez simplement ce code avant la balise &lt;/body&gt; :</p>
+                
+                <div class="code-block">
+&lt;script&gt;
+    // Configuration optionnelle
+    window.chatbotConfig = {
+        domain: 'votre-domaine.com',
+        apiUrl: 'https://votre-api.com/api'
+    };
+&lt;/script&gt;
+&lt;script src="https://votre-cdn.com/chatbot_widget.js"&gt;&lt;/script&gt;
+                </div>
+            </div>
+            
+            <h3>Fonctionnalités testées :</h3>
+            <ul>
+                <li>✅ Affichage du bouton de chat</li>
+                <li>✅ Ouverture/fermeture de la fenêtre de chat</li>
+                <li>✅ Envoi et réception de messages</li>
+                <li>✅ Interface responsive</li>
+                <li>✅ Personnalisation des couleurs</li>
+            </ul>
+            
+            <h3>Test du chatbot :</h3>
+            <p>Cliquez sur le bouton de chat en bas à droite pour tester les fonctionnalités suivantes :</p>
+            <ul>
+                <li>Salutations : "Bonjour", "Salut"</li>
+                <li>Informations produit : "Quels sont vos produits ?"</li>
+                <li>Contact : "Comment vous contacter ?"</li>
+                <li>Support : "J'ai un problème"</li>
+                <li>Extraction d'email : "Mon email est test@example.com"</li>
+            </ul>
+            
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </div>
+    </div>
+
+    <!-- Configuration du chatbot -->
+    <script>
+        window.chatbotConfig = {
+            domain: 'localhost',
+            apiUrl: 'http://localhost:5000/api',
+            primaryColor: '#007bff',
+            position: 'bottom-right'
+        };
+    </script>
+    
+    <!-- Widget de chatbot -->
+    <script src="/home/ubuntu/chatbot_widget.js"></script>
+</body>
+</html>
